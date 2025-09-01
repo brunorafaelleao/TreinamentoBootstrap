@@ -1,3 +1,3 @@
 ## Este repositório é para registrar dicas e projetos usando Bootstrap
 
-<img src="/bootstrap-logo-shadow.png" />
+<p align="center"><img src="/bootstrap-logo-shadow.png" style="align-items: center" /></p>
